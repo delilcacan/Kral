@@ -1,4 +1,4 @@
-# Kral 🎙️
+# Kral 
 
 A Turkish voice assistant for Windows, developed by **Delil Çaçan**.
 
